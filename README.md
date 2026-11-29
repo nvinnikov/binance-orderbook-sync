@@ -1,5 +1,15 @@
 # Binance Futures Order Book Analyzer
 
+| | |
+|---|---|
+| **Purpose** | Portfolio: show employers a Binance Futures order book sync with microstructure analytics on top. |
+| **Question** | none, this is a tool |
+| **Status** | Frozen, since 2026-04-09. Analytics layer (OBI, whale walls, SQLite timeseries) merged in #2; no work since. |
+| **Verdict** | not decided; no results recorded. The README's market claims are not tested in this repo. |
+| **Decision** | none, not a trading idea |
+| **Runs** | nothing; the `run-orderbook` workflow starts only by hand (workflow_dispatch) |
+| **Conclusions** | [CLAIMS.md](CLAIMS.md) |
+
 Real-time order book reconstruction and microstructure analytics for Binance Futures — built to surface liquidity signals before price moves, not just stream raw data.
 
 ## What it does
